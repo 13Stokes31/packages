@@ -10,3 +10,7 @@ keywords = ["gauss", "gaussian-elimination", "matrix", "linear-system", "rank", 
 categories = ["visualization"]
 compiler = "0.14.0"
 exclude = ["tests", "gallery", "TESTING.md", "install.sh", ".gitignore"]
+
+[tool.package-check.lints]
+# A leading underscore marks private helpers; single capitals name matrices and rows.
+"src/kebab-case" = { allow.matches = ["_.*", "[A-Z]"] }
