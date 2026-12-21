@@ -1,0 +1,12 @@
+[package]
+name = "gauss-steps"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Jesús Manuel González Meneses"]
+license = "MIT"
+description = "Typeset Gaussian elimination and inverses step by step."
+repository = "https://github.com/13Stokes31/gauss-steps"
+keywords = ["gauss", "gaussian-elimination", "matrix", "linear-system", "rank", "algebra", "education"]
+categories = ["visualization"]
+compiler = "0.14.0"
+exclude = ["tests", "gallery", "TESTING.md", "install.sh", ".gitignore"]
